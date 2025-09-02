@@ -4,19 +4,19 @@
 
     **(1) repo의 Issues 탭에서 생성**
 
-    <img width="1326" height="266" alt="github_issue01" src="https://github.com/user-attachments/assets/bfacc892-612b-4609-974c-164ae193a640" />
+    <img width="1300" height="260" alt="github_issue01" src="https://github.com/user-attachments/assets/bfacc892-612b-4609-974c-164ae193a640" />
 
     - 우측 상단 New issue
 
     <br><br>
 
-    <img width="1286" height="571" alt="github_issue02" src="https://github.com/user-attachments/assets/1c6e3e27-f026-42bc-9a44-a272bb191497" />
+    <img width="1200" height="570" alt="github_issue02" src="https://github.com/user-attachments/assets/1c6e3e27-f026-42bc-9a44-a272bb191497" />
 
     - 알맞은 템플릿을 고르거나 없다면 Blank issue로 생성
 
     <br><br>
 
-    <img width="782" height="675" alt="github_issue03" src="https://github.com/user-attachments/assets/b08e1f6b-0799-4736-ad6e-c70fcb7df003" />
+    <img width="760" height="670" alt="github_issue03" src="https://github.com/user-attachments/assets/b08e1f6b-0799-4736-ad6e-c70fcb7df003" />
 
     - 이슈 생성 시 Assignee (본인 및 필요한 경우 지정 인물), Label (템플릿은 자동으로 지정됨), Project (해당되는 프로젝트 선택) 지정해주세요.    
     - 특히 Project 지정해주어야 만드신 이슈가 해당 프로젝트에서 보입니다!
@@ -25,7 +25,7 @@
 
     **(2) repo의 Projects 탭 → 해당 Projects 안에서 생성**
 
-    <img width="1127" height="816" alt="github_project01" src="https://github.com/user-attachments/assets/b4f51942-23cb-474a-846a-05f6a8705f56" />
+    <img width="1100" height="810" alt="github_project01" src="https://github.com/user-attachments/assets/b4f51942-23cb-474a-846a-05f6a8705f56" />
     
     - 좌측하단 `+ Add item`
 
