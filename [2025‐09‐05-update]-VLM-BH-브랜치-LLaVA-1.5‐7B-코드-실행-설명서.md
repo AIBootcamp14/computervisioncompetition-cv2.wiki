@@ -1,15 +1,15 @@
 우선 폴더 구조입니다.
 
-├── data
-|   ├── test    # test 이미지 .jpg 파일들이 들어있는 폴더
-|   └── train   # train 이미지 .jpg 파일들이 들어있는 폴더
-|   ├── meta.csv
-|   ├── sample_submission.csv
-|   └── train.csv
-└── src
-    ├── data.py
-    ├── inference.py (아직 업로드 전)
-    └── test.py
+`├── data`
+`|   ├── test    # test 이미지 .jpg 파일들이 들어있는 폴더`
+`|   └── train   # train 이미지 .jpg 파일들이 들어있는 폴더`
+`|   ├── meta.csv`
+`|   ├── sample_submission.csv`
+`|   └── train.csv`
+`└── src`
+    `├── data.py`
+    `├── inference.py (아직 업로드 전)`
+    `└── test.py`
 
 data 폴더와 같은 위치에 src 폴더를 생성하고 그 안에 data.py 와 test.py 를 넣어주세요.
 
