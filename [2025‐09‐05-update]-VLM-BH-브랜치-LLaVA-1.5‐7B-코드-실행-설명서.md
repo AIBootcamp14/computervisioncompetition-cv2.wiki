@@ -11,7 +11,7 @@
     ├── data.py
     ├── inference.py (아직 업로드 전)
     └── test.py
-'''
+```
 
 data 폴더와 같은 위치에 src 폴더를 생성하고 그 안에 data.py 와 test.py 를 넣어주세요.
 
