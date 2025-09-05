@@ -1,5 +1,6 @@
 우선 폴더 구조입니다.
 
+```bash
 ├── data
 |   ├── test    # test 이미지 .jpg 파일들이 들어있는 폴더
 |   └── train   # train 이미지 .jpg 파일들이 들어있는 폴더
