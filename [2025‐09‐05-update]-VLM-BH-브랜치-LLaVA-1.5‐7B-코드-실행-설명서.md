@@ -1,15 +1,15 @@
 우선 폴더 구조입니다.
 
-`├── data`
-`|   ├── test    # test 이미지 .jpg 파일들이 들어있는 폴더`
-`|   └── train   # train 이미지 .jpg 파일들이 들어있는 폴더`
-`|   ├── meta.csv`
-`|   ├── sample_submission.csv`
-`|   └── train.csv`
-`└── src`
-    `├── data.py`
-    `├── inference.py (아직 업로드 전)`
-    `└── test.py`
+├── data
+|   ├── test    # test 이미지 .jpg 파일들이 들어있는 폴더
+|   └── train   # train 이미지 .jpg 파일들이 들어있는 폴더
+|   ├── meta.csv
+|   ├── sample_submission.csv
+|   └── train.csv
+└── src
+    ├── data.py
+    ├── inference.py (아직 업로드 전)
+    └── test.py
 
 data 폴더와 같은 위치에 src 폴더를 생성하고 그 안에 data.py 와 test.py 를 넣어주세요.
 
@@ -32,6 +32,7 @@ pip install opencv-python open_clip_torch
 clip 을 활용하기 위해 설치합니다.
 
 yml 파일이 아닌 이곳에 설치방법을 나열한 것은 필요한 것들에 대한 설명을 하고자입니다.
+
 =================================
 
 data.py 실행을 위해 프롬프트 위치를 src 폴더로 이동한 후 아래 명령을 통해 실행합니다.
